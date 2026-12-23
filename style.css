@@ -168,3 +168,57 @@ body.atlas-mode{overflow:hidden}body.atlas-mode .brand-footer{display:none}#main
   .home-page :is(.grid,.home-style-list) .catalog-price-row .save{font-size:12px;padding:7px 10px;min-width:80px}
   .home-page .grid .card-body>.text-link{font-size:12px}
 }
+/* Jingdong × ROBAM: keep the supplied poster intact and align interactive overlays to its native coordinates. */
+.jd-welcome.kitchen-welcome{background:linear-gradient(180deg,#7c6b58 0%,#81705f 28%,#e9e5df 64%,#f7f7f6 100%);align-items:center;justify-content:center;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);overflow:auto}
+.kitchen-welcome .welcome-stage{position:relative;display:block;flex:none;container-type:inline-size;width:min(100vw,540px,calc((100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)) * .51416015625));max-width:100%;min-height:0;max-height:none;aspect-ratio:1053/2048;overflow:visible;background:#f7f6f4;box-shadow:none}
+.kitchen-welcome .welcome-poster{width:100%;height:auto;max-height:none;aspect-ratio:1053/2048;object-fit:contain}
+.welcome-video{position:absolute;top:37.5%;left:7.98%;width:84.04%;aspect-ratio:16/9;border-radius:4.65cqw;overflow:hidden;background:#242424;isolation:isolate}
+.welcome-video video{display:block;width:100%;height:100%;object-fit:contain;background:#242424}
+.welcome-video-open{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;padding:9px;cursor:pointer;color:white;background:transparent}
+.welcome-video-open span{display:block;padding:5px 8px;border-radius:20px;background:#0008;color:white;font-size:clamp(9px,2.65cqw,14px);line-height:1.2;backdrop-filter:blur(5px);pointer-events:none}
+.welcome-video-open:focus-visible{outline:2px solid white;outline-offset:-4px}
+.welcome-video-close{display:none}
+.welcome-video.expanded{position:fixed;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:0;background:black;z-index:100;display:flex;align-items:center;justify-content:center}
+.welcome-video.expanded video{width:100%;height:100%;object-fit:contain;background:black}
+.welcome-video.expanded .welcome-video-close{position:absolute;top:max(12px,env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));display:block;padding:10px 15px;color:#fff;background:#333d;border-radius:24px;min-height:44px;z-index:2;font-size:15px}
+.welcome-video video:fullscreen{width:100%;height:100%;object-fit:contain;background:#000}
+.kitchen-welcome .welcome-actions{position:absolute;left:7.98%;right:7.98%;width:auto;height:4.88%;top:94.43%;transform:translateY(-50%);display:grid;place-items:center;padding:0;min-height:0;background:none}
+.kitchen-welcome .welcome-enter{width:100%;max-width:none;height:100%;min-height:44px;border-radius:999px;background:#E1251B;font-size:clamp(14px,4.05cqw,23px);line-height:1.15;font-weight:600;letter-spacing:0;box-shadow:none;padding:0 8px}
+.kitchen-welcome .welcome-enter:hover{background:#d72319;transform:none}
+.kitchen-welcome .welcome-enter:active{transform:scale(.98)}
+.kitchen-welcome .welcome-enter{border:0;outline:none;box-shadow:none;transform-origin:center;animation:kitchen-button-breathe 2.2s cubic-bezier(.39,0,.24,1) infinite}
+.kitchen-welcome .welcome-enter::before{display:none;animation:none}
+.kitchen-welcome .welcome-enter:focus{outline:none}
+.kitchen-welcome .welcome-enter:focus-visible{outline:2px solid #333;outline-offset:3px}
+.kitchen-welcome:focus{outline:none}
+.kitchen-welcome .welcome-enter:active,.kitchen-welcome .welcome-enter:disabled{animation:none;transform:scale(.98)}
+@keyframes kitchen-button-breathe{0%,100%{transform:scale(1)}24%{transform:scale(1.045)}43%{transform:scale(1.008)}61%{transform:scale(1.029)}81%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.kitchen-welcome .welcome-enter{animation:none!important;transform:none}}
+@media(max-width:620px) and (orientation:portrait){.jd-welcome.kitchen-welcome{align-items:center}.kitchen-welcome .welcome-stage{min-height:0;max-height:none;overflow:visible}.kitchen-welcome .welcome-poster{max-height:none}}
+
+/* Fullscreen media area: on portrait phones rotate the player itself if OS orientation lock is unavailable. */
+.welcome-video-surface{position:relative;width:100%;height:100%;background:#242424}
+.kitchen-welcome.video-playing{background:#000;overflow:hidden}
+.kitchen-welcome.video-playing .welcome-stage{visibility:hidden}
+.welcome-video.expanded .welcome-video-surface{position:relative;width:100%;height:100%;background:#000;flex:none}
+.welcome-video.expanded:fullscreen{background:#000}
+.welcome-video.expanded .welcome-video-close:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(orientation:portrait){
+ .welcome-video.expanded.mobile-landscape .welcome-video-surface{position:absolute;top:50%;left:50%;width:100dvh;height:100dvw;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center}
+ .welcome-video.expanded.mobile-landscape .welcome-video-close{top:max(12px,env(safe-area-inset-right,0px));right:max(12px,env(safe-area-inset-bottom,0px))}
+}
+
+/* Explicit and always-visible screen mode selector alongside Close. */
+.welcome-video:not(.expanded){top:calc(37.5% - 10px)}
+.welcome-orientation-switch{display:none}
+.welcome-video.expanded .welcome-orientation-switch{position:absolute;top:max(12px,env(safe-area-inset-top,0px));right:calc(max(12px,env(safe-area-inset-right,0px)) + 84px);display:flex;gap:3px;padding:3px;border-radius:28px;background:#292929dc;color:#fff;z-index:3;backdrop-filter:blur(9px)}
+.welcome-orientation-switch button{min-width:66px;min-height:38px;padding:7px 13px;border:0;border-radius:23px;color:#fff;font-family:JD-LangZheng,'Microsoft Yahei',sans-serif;font-size:15px;line-height:1;font-weight:600;white-space:nowrap;transition:background .18s,color .18s}
+.welcome-orientation-switch button[aria-pressed=true]{background:#fff;color:#242424}
+.welcome-orientation-switch button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(orientation:portrait){.welcome-video.expanded.mobile-landscape .welcome-orientation-switch{top:max(12px,env(safe-area-inset-right,0px));right:calc(max(12px,env(safe-area-inset-bottom,0px)) + 84px)}}
+@media(orientation:landscape){
+ .welcome-video.expanded.portrait-mode .welcome-video-surface{height:100%;width:min(100%,56.25dvh);background:#000}
+ .welcome-video.expanded.portrait-mode.phone-device .welcome-video-surface{position:absolute;top:50%;left:50%;width:100dvh;height:100dvw;transform:translate(-50%,-50%) rotate(-90deg);transform-origin:center}
+ .welcome-video.expanded.portrait-mode.phone-device .welcome-video-close{top:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-top,0px))}
+ .welcome-video.expanded.portrait-mode.phone-device .welcome-orientation-switch{top:max(12px,env(safe-area-inset-left,0px));right:calc(max(12px,env(safe-area-inset-top,0px)) + 84px)}
+}
