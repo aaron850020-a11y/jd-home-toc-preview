@@ -70,3 +70,101 @@ body.atlas-mode{overflow:hidden}body.atlas-mode .brand-footer{display:none}#main
   .promise strong{font-size:13px}
   .promise small{font-size:10px;margin-top:3px;white-space:nowrap}
 }
+/* JD floating glass tab bar and compact home editorial layout. */
+.home-page .section{padding:36px 0 0}
+.home-page .section+.section{border-top:0;padding-top:42px}
+.home-page .section-title{margin:0 0 18px;gap:14px}
+.home-page .section-title h2{margin:0;letter-spacing:-.5px}
+.home-page .section-title p{margin:6px 0 0}
+.home-page .section-title>div{min-width:0}
+.home-page .section-title .text-link{flex:none}
+.home-page .home-product-shelf{margin:20px 0 0}
+.home-page .home-product-shelf+.home-product-shelf{margin-top:28px}
+.home-page .home-shelf-head{border:0;padding:0;margin:0 0 12px}
+.home-page .home-reference{margin:22px 0 32px}
+.promise small{margin-top:0}
+@media(max-width:760px){
+  :root{
+    --jd-nav-gap:max(12px,calc(var(--jd-gesture-inset) + 6px));
+    --jd-glass-height:62px;
+    --jd-nav-height:calc(var(--jd-glass-height) + var(--jd-nav-gap) + 10px);
+  }
+  .mobile-bar{
+    left:max(12px,calc(env(safe-area-inset-left,0px) + 8px));
+    right:max(12px,calc(env(safe-area-inset-right,0px) + 8px));
+    bottom:var(--jd-nav-gap);height:var(--jd-glass-height);
+    padding:5px;border:1px solid rgba(255,255,255,.84);border-radius:36px;
+    background:rgba(255,255,255,.96);box-shadow:0 6px 24px rgba(52,37,23,.14),0 1px 3px rgba(37,26,17,.09),inset 0 0 0 1px rgba(255,255,255,.54);
+    isolation:isolate;
+  }
+  @supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+    .mobile-bar{background:rgba(250,250,250,.64);-webkit-backdrop-filter:blur(11px) saturate(135%);backdrop-filter:blur(11px) saturate(135%)}
+  }
+  .mobile-bar a,.mobile-bar button{
+    position:relative;height:50px;min-width:0;flex:1;gap:3px;border-radius:27px;color:#453e39;transition:background .2s,color .2s,transform .2s;
+  }
+  .mobile-bar a.active{color:#E1251B;background:rgba(62,62,62,.12);box-shadow:none}
+  .mobile-bar a:active,.mobile-bar button:active{transform:scale(.96)}
+  .mobile-bar a .nav-icon,.mobile-bar button .nav-icon{width:23px;height:23px}
+  .mobile-bar span{font-size:11px;line-height:1.15}
+  #toast{bottom:calc(var(--jd-nav-height) + 10px)}
+  body.atlas-mode{padding-bottom:0}
+  .promise small{margin-top:0;transform:translateY(-1px)}
+  .home-page .section{padding-top:28px}
+  .home-page .section+.section{padding-top:30px}
+  .home-page .section-title{margin:0 0 14px;gap:8px;align-items:flex-end}
+  .home-page .section-title h2{font-size:clamp(21px,5.2vw,26px);line-height:1.3;letter-spacing:-.4px}
+  .home-page .section-title p{font-size:12px;line-height:1.45;margin:5px 0 0}
+  .home-page .section-title .text-link{font-size:11px;white-space:nowrap}
+  .home-page .home-product-shelf{margin:16px 0 0}
+  .home-page .home-product-shelf+.home-product-shelf{margin-top:21px}
+  .home-page .home-shelf-head{margin:0 0 10px;gap:6px}
+  .home-page .home-shelf-head h3{font-size:17px}
+  .home-page .home-shelf-head span{font-size:10px;white-space:nowrap}
+  .home-page .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .home-page .grid>.card{display:flex;flex-direction:column;min-width:0}
+  .home-page .grid>.card .card-body{display:flex;flex-direction:column;align-items:flex-start;padding:11px;flex:1;min-width:0}
+  .home-page .grid .card-body h3{font-size:15px;line-height:1.35;margin:0 0 5px;overflow-wrap:anywhere}
+  .home-page .grid .card-body p{font-size:12px;line-height:1.45;margin:0 0 9px;overflow-wrap:anywhere}
+  .home-page .grid .label{font-size:10px;padding:3px 6px;margin-bottom:6px}
+  .home-page .grid .catalog-price-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;width:100%;margin-top:auto}
+  .home-page .grid .catalog-price-row .price{font-size:17px;white-space:nowrap}
+  .home-page .grid .catalog-price-row .price small{font-size:10px}
+  .home-page .grid .catalog-price-row .save{font-size:11px;padding:5px 7px;min-width:0}
+  .home-page .grid .card-body>.text-link{margin-top:auto;font-size:11px}
+  .home-page .home-reference{margin:18px 0 26px}
+}
+@media(prefers-reduced-motion:reduce){.mobile-bar a,.mobile-bar button{transition:none}}
+/* Consistent two-column homepage previews; full catalog remains accessible. */
+.home-page .home-shelf-head .text-link{font-size:12px}
+@media(max-width:760px){
+  .home-page .home-shelf-head .text-link{font-size:11px}
+  .home-page .home-style-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .home-page .home-style-list>.card{display:flex;flex-direction:column;min-width:0}
+  .home-page .home-style-list>.card .card-body{display:flex;flex-direction:column;align-items:flex-start;padding:11px;flex:1;min-width:0}
+  .home-page .home-style-list .card-body h3{font-size:15px;line-height:1.35;margin:0 0 5px;overflow-wrap:anywhere}
+  .home-page .home-style-list .card-body p{font-size:12px;line-height:1.45;margin:0 0 9px;overflow-wrap:anywhere}
+  .home-page .home-style-list .label{font-size:10px;padding:3px 6px;margin-bottom:6px}
+  .home-page .home-style-list .catalog-price-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px;width:100%;margin-top:auto}
+  .home-page .home-style-list .catalog-price-row .price{font-size:17px;white-space:nowrap}
+  .home-page .home-style-list .catalog-price-row .price small{font-size:10px}
+  .home-page .home-style-list .catalog-price-row .save{font-size:11px;padding:5px 7px;min-width:0}
+}
+/* Refined light glass capsule with a flat selected state; mobile home single column. */
+@media(max-width:760px){
+  .mobile-bar{
+    border-color:rgba(255,255,255,.88);
+    box-shadow:0 5px 18px rgba(36,29,26,.12),0 0 0 1px rgba(65,65,65,.09),inset 0 1px 1px rgba(255,255,255,.85),inset 0 -1px 1px rgba(99,99,99,.15);
+  }
+  .mobile-bar a.active{background-image:none}
+  .home-page .grid,.home-page .home-style-list{grid-template-columns:minmax(0,1fr);gap:14px}
+  .home-page :is(.grid,.home-style-list)>.card .card-body{padding:16px}
+  .home-page :is(.grid,.home-style-list) .card-body h3{font-size:20px;line-height:1.35;margin:0 0 7px}
+  .home-page :is(.grid,.home-style-list) .card-body p{font-size:14px;line-height:1.5;margin:0 0 11px}
+  .home-page :is(.grid,.home-style-list) .label{font-size:11px;padding:4px 7px;margin-bottom:7px}
+  .home-page :is(.grid,.home-style-list) .catalog-price-row{gap:10px;flex-wrap:wrap;justify-content:space-between}
+  .home-page :is(.grid,.home-style-list) .catalog-price-row .price{font-size:23px}
+  .home-page :is(.grid,.home-style-list) .catalog-price-row .price small{font-size:12px}
+  .home-page :is(.grid,.home-style-list) .catalog-price-row .save{font-size:12px;padding:7px 10px;min-width:80px}
+  .home-page .grid .card-body>.text-link{font-size:12px}
+}

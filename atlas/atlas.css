@@ -154,3 +154,6 @@
  .detail-shell .detail-hero{margin-top:0;padding-top:20px}
  .detail-shell .detail-title .eyebrow{font-size:10px;letter-spacing:.06em}
 }
+
+/* Embedded consumer navigation floats above the catalog; reserve scrolling room. */
+@media screen and (max-width:760px){body{padding-bottom:var(--jd-atlas-clearance,0px)}}
