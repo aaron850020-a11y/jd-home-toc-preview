@@ -37,3 +37,36 @@
 @media(max-width:760px){.craft-list{gap:15px;max-width:none}.craft-list .craft-landscape .card-body{padding:16px}.craft-list .craft-landscape .card-body h3{font-size:18px;line-height:1.45;margin:5px 0 7px}.craft-list .craft-landscape .card-body p{font-size:13px;line-height:1.7}.craft-list .craft-landscape .label{font-size:12px;margin:0}}
 /* Wide desktop: two cards per row while narrow/mobile retains its intended grid. */
 @media(min-width:1024px){.home-page,.catalog-page{width:min(90%,1240px)}.home-page .grid,.home-page .home-style-list,.catalog-page>.grid,.catalog-page .section>.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.home-page .catalog-stack-card,.catalog-page .catalog-stack-card{display:flex;flex-direction:column}.home-page .catalog-stack-card .card-body,.catalog-page .catalog-stack-card .card-body{flex:1;display:flex;flex-direction:column;align-items:flex-start}.home-page .catalog-stack-card .catalog-price-row,.catalog-page .catalog-stack-card .catalog-price-row{width:100%;margin-top:auto}.craft-list{max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.craft-list .craft-landscape{display:flex;flex-direction:column}.craft-list .craft-landscape .card-body{flex:1}}
+/* 全屋定制风格画册：保持独立画册的原版视觉和交互。 */
+body.atlas-mode{overflow:hidden}body.atlas-mode .brand-footer{display:none}#main.custom-page{width:100%;max-width:none;margin:0;padding:0;min-height:0;height:var(--atlas-height,calc(100dvh - 82px));overflow:hidden}#main.custom-page .custom-atlas{display:block;width:100%;height:100%;border:0;background:#ead9bf}body.atlas-mode .mobile-bar{z-index:100}
+
+/* JD mobile navigation safe area: comfortable minimum and native gesture inset. */
+@media(max-width:760px){
+  :root{
+    --jd-gesture-inset:env(safe-area-inset-bottom,0px);
+    --jd-nav-bottom:max(18px,calc(var(--jd-gesture-inset) + 6px));
+    --jd-nav-height:calc(53px + var(--jd-nav-bottom));
+  }
+  .header{height:calc(62px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+  body{padding-bottom:var(--jd-nav-height)}
+  .mobile-bar{
+    height:var(--jd-nav-height);padding-top:8px;padding-bottom:var(--jd-nav-bottom);
+    padding-left:max(3px,env(safe-area-inset-left,0px));padding-right:max(3px,env(safe-area-inset-right,0px));
+    background:#fff;box-sizing:border-box;
+  }
+  .mobile-bar a,.mobile-bar button{height:45px;flex:1;min-width:0}
+  #toast{bottom:calc(var(--jd-nav-height) + 16px)}
+}
+/* JD promise icons: three equal, centered brand-benefit blocks. */
+.promise{padding:22px 5%;gap:0}
+.promise div{padding:3px 12px;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px}
+.promise-icon{width:30px;height:30px;display:block;flex:none;color:#E1251B}
+.promise strong{font-size:16px;line-height:1.45;font-weight:600}
+.promise small{font-size:12px;line-height:1.4;margin-top:4px}
+@media(max-width:760px){
+  .promise{padding:16px 3%;gap:0}
+  .promise div{padding:0 4px;gap:7px}
+  .promise-icon{width:25px;height:25px}
+  .promise strong{font-size:13px}
+  .promise small{font-size:10px;margin-top:3px;white-space:nowrap}
+}
