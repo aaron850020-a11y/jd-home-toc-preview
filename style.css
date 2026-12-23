@@ -222,3 +222,18 @@ body.atlas-mode{overflow:hidden}body.atlas-mode .brand-footer{display:none}#main
  .welcome-video.expanded.portrait-mode.phone-device .welcome-video-close{top:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-top,0px))}
  .welcome-video.expanded.portrait-mode.phone-device .welcome-orientation-switch{top:max(12px,env(safe-area-inset-left,0px));right:calc(max(12px,env(safe-area-inset-top,0px)) + 84px)}
 }
+
+/* Final 1080×1920 co-brand artwork. Video follows exact 908×511 mask from the supplied mockup. */
+.kitchen-welcome .welcome-stage{width:min(100vw,540px,calc((100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)) * .5625));aspect-ratio:1080/1920}
+.kitchen-welcome .welcome-poster{aspect-ratio:1080/1920}
+.kitchen-welcome .welcome-kitchen-brand-tag{position:absolute;left:7.962962963%;top:32.395833333%;width:36.111111111%;height:auto;aspect-ratio:390/89;display:block;object-fit:contain;pointer-events:none}
+.kitchen-welcome .welcome-video:not(.expanded){left:7.962962963%;top:35.520833333%;width:84.074074074%;aspect-ratio:908/511;border-radius:2.222222222cqw;overflow:hidden;background:#242424;-webkit-mask-image:url('img/jd-kitchen-v2-mask.png');mask-image:url('img/jd-kitchen-v2-mask.png');-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;mask-mode:alpha}
+.kitchen-welcome .welcome-video:not(.expanded) .welcome-video-surface{overflow:hidden;background:#242424 url('img/jd-kitchen-video-poster.jpg') center/cover no-repeat}
+.kitchen-welcome .welcome-video:not(.expanded) video{position:absolute;inset:-1px;display:block;width:calc(100% + 2px);height:calc(100% + 2px);object-fit:cover;object-position:center;background:transparent}
+.kitchen-welcome .welcome-actions{left:7.962962963%;right:7.962962963%;top:94.0%;height:5.208333333%}
+
+.kitchen-welcome .welcome-enter{background:linear-gradient(105deg,#E1251B 0%,#D91C1A 55%,#A80D1A 100%)}
+.kitchen-welcome .welcome-enter:hover{background:linear-gradient(105deg,#DF2018 0%,#D01918 55%,#9F0B17 100%)}
+/* Keep exact layout bounds while bleeding the masked playback surface 1px across anti-aliased artwork edges. */
+.kitchen-welcome .welcome-video:not(.expanded){overflow:visible;background:transparent;border-radius:0;-webkit-mask-image:none;mask-image:none}
+.kitchen-welcome .welcome-video:not(.expanded) .welcome-video-surface{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);-webkit-mask-image:url('img/jd-kitchen-v2-mask.png');mask-image:url('img/jd-kitchen-v2-mask.png');-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;mask-mode:alpha;border-radius:2.222222222cqw}
