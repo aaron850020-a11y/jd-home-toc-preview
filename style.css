@@ -85,7 +85,7 @@ body.atlas-mode{overflow:hidden}body.atlas-mode .brand-footer{display:none}#main
 .promise small{margin-top:0}
 @media(max-width:760px){
   :root{
-    --jd-nav-gap:max(12px,calc(var(--jd-gesture-inset) + 6px));
+    --jd-nav-gap:max(10px,calc(var(--jd-gesture-inset) - 12px));
     --jd-glass-height:62px;
     --jd-nav-height:calc(var(--jd-glass-height) + var(--jd-nav-gap) + 10px);
   }
