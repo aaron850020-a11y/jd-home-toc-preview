@@ -371,3 +371,19 @@ body.kitchen-home-mode .brand-footer{display:none}
 /* Service source diagrams and photographs should not crop any embedded annotation. */
 .product-detail-page .detail-service-image{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
 .product-detail-page .detail-part,.product-detail-page .detail-disclosure{scroll-margin-top:75px}
+/* Mobile opening artwork begins at the web viewport top, including WeChat and Safari.
+   Keep the 9:16 artwork and video geometry intact; any extra height belongs below it. */
+@media(max-width:760px) and (orientation:portrait){
+  .jd-welcome.kitchen-welcome:not(.video-playing){
+    align-items:flex-start;
+    justify-content:center;
+    padding:0 0 env(safe-area-inset-bottom,0px);
+    background:#f5f4f0;
+  }
+  .kitchen-welcome .welcome-stage{
+    width:min(100vw,540px,calc((100vh - env(safe-area-inset-bottom,0px)) * .5625));
+    width:min(100vw,540px,calc((100dvh - env(safe-area-inset-bottom,0px)) * .5625));
+    margin-top:0;
+    align-self:flex-start;
+  }
+}
