@@ -176,3 +176,241 @@
 }
 /* Small-screen catalog information wraps instead of being ellipsized. */
 @media(max-width:760px){.atlas-shell .suite-card-copy>p{white-space:normal;text-overflow:clip;overflow:visible;overflow-wrap:anywhere;line-height:1.45}.atlas-shell .suite-card h3,.detail-shell .detail-title h1,.detail-shell .material-card-description h3,.detail-shell .material-card-description p{overflow-wrap:anywhere;white-space:normal}.atlas-shell .suite-card-copy{padding:11px}.atlas-shell .catalog-section{padding-block:24px}.atlas-shell .suite-grid{gap:14px}.detail-shell .material-card-description{gap:8px;flex-wrap:wrap;padding:12px}.detail-shell .material-card-description>div{min-width:0}.detail-shell .material-card-description>strong{white-space:normal;overflow-wrap:anywhere}}
+
+/* Mobile catalog reading hierarchy: do not alter the original palette or poster/print layouts. */
+@media screen and (max-width:760px){
+ .atlas-shell .catalog-heading h2,.atlas-shell .style-overview h2,.detail-shell .detail-title h1{font-size:25px;line-height:1.3}
+ .atlas-shell .catalog-heading p,.atlas-shell .concept-copy p,.detail-shell .detail-title p,.detail-shell .material-card-description p{font-size:14px;line-height:1.6}
+ .atlas-shell .suite-card-copy>p,.detail-shell .material-card-description small,.detail-shell .material-footnote{font-size:12px;line-height:1.5}
+ .atlas-shell .suite-card h3,.detail-shell .material-card-description h3{font-size:22px;line-height:1.4}
+ .atlas-shell .palette-selector button,.atlas-shell .filter-tabs button,.atlas-shell .series-tabs button{font-size:13px;line-height:1.35;white-space:normal}
+ .detail-shell .atlas-detail-back{font-size:14px}
+}
+
+/* Consumer atlas: readable Chinese labels, compact style switching, glass tags and coherent cards. */
+@media screen{
+ .atlas-shell .theatre-language,.atlas-shell .theatre-overline,.atlas-shell .editorial-intro,.atlas-shell .palette-heading,.atlas-shell .palette-selector,.atlas-shell .palette-scroll-control,.atlas-shell .concept-colors,.atlas-shell .concept-note{display:none!important}
+ .atlas-shell .theatre-hero{height:auto;min-height:0;max-height:none;position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:22px 35px;align-items:center;padding:28px 4.3vw 24px}
+ .atlas-shell .theatre-copy{position:static;inset:auto;pointer-events:auto;grid-column:1;grid-row:1;min-width:0}
+ .atlas-shell .theatre-copy h1{font-size:clamp(32px,4.1vw,62px);line-height:1.25;font-weight:600;margin:0;letter-spacing:-.03em}
+ .atlas-shell .theatre-copy h1>span>span{white-space:normal}
+ .atlas-shell .theatre-signature{margin-top:13px}
+ .atlas-shell .theatre-copy p{font-size:16px;line-height:1.6;max-width:none;position:static;margin:16px 0 0}
+ .atlas-shell .theatre-explore{position:static;margin-top:10px;padding:9px 0;gap:12px;color:var(--ink);font-size:14px;font-weight:600}
+ .atlas-shell .theatre-picture{position:relative;inset:auto;clip-path:none;min-height:0;aspect-ratio:16/10;grid-column:2;grid-row:1;border-radius:15px;overflow:hidden}
+ .atlas-shell .theatre-picture .theatre-scene{border-radius:0;object-fit:cover;object-position:center}
+ .atlas-shell .theatre-rail{display:flex;align-items:center;gap:15px;position:static;inset:auto;grid-column:1/-1;min-height:0}
+ .atlas-shell .theatre-style-nav{display:flex;flex:1;min-width:0;border:0;overflow-x:auto;overflow-y:hidden;gap:8px;justify-content:flex-start;scroll-snap-type:x proximity;padding:3px 0;scrollbar-width:none}
+ .atlas-shell .theatre-style-nav button{flex:0 0 auto;min-height:40px;padding:9px 16px;min-width:0;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);background:color-mix(in srgb,var(--surface) 55%,transparent);color:var(--ink);font-size:14px;line-height:1.35;white-space:nowrap;scroll-snap-align:start}
+ .atlas-shell .theatre-style-nav button.active{background:var(--ink);color:var(--on-ink);border-color:var(--ink);font-weight:600}
+ .atlas-shell .theatre-open{display:inline-flex;gap:8px;white-space:nowrap;justify-content:center;align-items:center;border:0;background:var(--ink);color:var(--on-ink);border-radius:999px;padding:11px 16px;min-height:42px;font-size:13px;flex:none}
+ .atlas-shell .theatre-note{position:static;inset:auto;grid-column:1/-1;display:block;font-size:12px;line-height:1.6;color:var(--quiet);margin-top:-9px}
+ .atlas-shell .style-overview{padding:0 0 22px;scroll-margin-top:12px}
+ .atlas-shell .section-topline{border:0;padding:0;margin:0;letter-spacing:0}
+ .atlas-shell .section-topline span:first-child,.atlas-shell .section-topline span:only-child{font-size:clamp(24px,2.4vw,32px);font-weight:600;color:var(--ink);line-height:1.3;text-align:left;letter-spacing:0;opacity:1}
+ .atlas-shell .style-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+ .atlas-shell .style-grid .style-tile{height:auto;aspect-ratio:16/10;border-radius:15px;outline-offset:2px}
+ .atlas-shell .style-grid .style-tile.selected{outline:2px solid var(--accent)}
+ .atlas-shell .tile-meta{gap:4px;left:15px;right:26px;bottom:13px}
+ .atlas-shell .tile-meta strong{font-size:20px;line-height:1.3;font-weight:600}
+ .atlas-shell .tile-meta small{font-size:12px;color:#fff;opacity:.9;line-height:1.35}
+ .atlas-shell .style-concept{display:block;border-radius:15px;padding:16px 19px;margin-top:12px}
+ .atlas-shell .concept-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;align-items:center;animation:none}
+ .atlas-shell .concept-copy h3{font-size:22px;font-weight:600;line-height:1.3;margin:0;color:#292622;grid-column:1}
+ .atlas-shell .concept-copy p{font-size:14px;line-height:1.55;margin:0;grid-column:1}
+ .atlas-shell .concept-copy a{grid-column:2;grid-row:1/3;margin:0;padding:9px 11px;border:0;border-radius:999px;background:#3e322a;color:#fff;white-space:nowrap;font-size:13px;gap:5px}
+ .atlas-shell .concept-copy a svg{width:15px;height:15px;flex:none}
+ .atlas-shell .catalog-section{padding-block:20px 28px;scroll-margin-top:12px}
+ .atlas-shell .catalog-heading{display:block;margin:0 0 14px}
+ .atlas-shell .catalog-heading h2{font-size:clamp(24px,2.4vw,32px);line-height:1.3;font-weight:600;margin:0;letter-spacing:0;max-width:none}
+ .atlas-shell .catalog-heading p{font-size:14px;line-height:1.55;margin:6px 0 0;max-width:none}
+ .atlas-shell .filter-bar{display:flex;flex-direction:column;align-items:stretch;gap:9px;border:0;padding:0;margin-bottom:10px}
+ .atlas-shell .filter-tools{order:-1;margin:0;width:100%}
+ .atlas-shell .search{min-height:44px;width:100%;background:color-mix(in srgb,var(--surface) 60%,transparent);border-radius:12px}
+ .atlas-shell .search input{min-width:0;flex:1}
+ .atlas-shell .filter-tabs{gap:7px;display:flex;overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;min-width:0;padding:2px 0 4px;scrollbar-width:none}
+ .atlas-shell .filter-tabs button{flex:0 0 auto;min-height:39px;min-width:0;white-space:nowrap;padding:8px 13px;font-size:13px;line-height:1.35;border-radius:999px}
+ .atlas-shell .series-tabs{margin:0;gap:7px}
+ .atlas-shell .series-tabs button{min-height:41px;border-radius:999px;padding:9px 13px;line-height:1.35;white-space:nowrap}
+ .atlas-shell .catalog-results-heading .result-count{margin-block:12px;font-size:13px;line-height:1.4}
+ .atlas-shell .catalog-results-heading .show-all{font-size:13px}
+ .atlas-shell .suite-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+ .atlas-shell .suite-card{position:relative;display:flex;flex-direction:column;min-width:0;border-radius:15px;border:1px solid #e2e2e2;background:#fff;color:#292622;overflow:hidden;box-shadow:none}
+ .atlas-shell .suite-card-link{display:flex;flex-direction:column;flex:1;min-width:0}
+ .atlas-shell .suite-image{aspect-ratio:16/10;border-radius:15px 15px 0 0}
+ .atlas-shell .suite-image:after{display:none!important}
+ .atlas-shell .suite-image-tag{left:12px;top:12px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.68);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);color:#292622;font-size:12px;font-weight:500;line-height:1.25;letter-spacing:0}
+ .atlas-shell .suite-card-copy{padding:14px 14px 7px;display:flex;flex-direction:column;gap:6px;min-width:0}
+ .atlas-shell .suite-card h3{font-size:23px;color:#292622;line-height:1.35;margin:0;font-weight:600;letter-spacing:0;transform:none!important}
+ .atlas-shell .suite-kind{font-size:12px;color:#70665e;line-height:1.45;letter-spacing:0;overflow-wrap:anywhere}
+ .atlas-shell .suite-card-copy>p.consumer-pending{font-size:12px;line-height:1.5;color:#80502d;margin:0}
+ .atlas-shell .consumer-card-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:10px;margin:0;padding:8px 14px 13px;border:0}
+ .atlas-shell .consumer-card-footer .material-preview{display:flex;flex-wrap:wrap;flex:1;gap:5px;margin:0;padding:0;border:0;min-width:0}
+ .atlas-shell .consumer-card-footer .material-preview img{width:29px;height:29px;border:1px solid #e8e6e3;border-radius:5px;transform:none!important}
+ .material-preview small[hidden]{display:none!important}
+ .atlas-shell .consumer-card-footer .customer-share-card{border-radius:0;overflow:visible;flex:none}
+ .atlas-shell .consumer-card-footer .suite-share{border:1px solid #e5ded5;background:#f5f2ed;color:#4d4035;border-radius:999px;min-height:36px;padding:7px 10px;font-size:12px;line-height:1.3;display:inline-flex;gap:5px;align-items:center;white-space:normal}
+ .atlas-heart-icon,.detail-shell .detail-actions .atlas-heart-icon{width:42px;height:42px;min-width:42px;min-height:42px;padding:0;border-radius:50%;display:grid;place-items:center;background:#3e322a;color:white;border:1px solid #fff7;flex:none;transform:none!important}
+ .atlas-shell .suite-card>.atlas-heart-icon{position:absolute;top:10px;right:10px;z-index:3;background:rgba(62,50,42,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+ .atlas-heart-icon span{display:none}
+ .atlas-heart-icon svg{width:20px;height:20px}
+ .atlas-heart-icon[aria-pressed=true],.atlas-shell .suite-card>.atlas-heart-icon[aria-pressed=true],.detail-shell .detail-actions .atlas-heart-icon[aria-pressed=true]{background:#e1251b;border-color:#e1251b;color:#fff}
+ .atlas-shell .consumer-section-title,.detail-shell .consumer-section-title{font-size:24px;line-height:1.3;font-weight:600;color:var(--ink);letter-spacing:0}
+ .atlas-shell .footer-gallery-heading,.detail-shell .footer-gallery-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px}
+ .atlas-shell .footer-gallery-heading>div,.detail-shell .footer-gallery-heading>div{width:auto;margin:0}
+ .detail-shell .detail-hero{padding-top:22px;margin-top:0;margin-bottom:20px;gap:16px}
+ .detail-shell .detail-title h1{font-size:clamp(28px,3vw,42px);font-weight:600;line-height:1.3;margin:0 0 7px}
+ .detail-shell .detail-title p{font-size:14px;line-height:1.55;margin:6px 0 0}
+ .detail-shell .detail-actions{gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
+ .detail-shell .customer-share-detail{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px}
+ .detail-shell .customer-share-detail .text-button{display:inline-flex;min-height:40px;gap:5px;align-items:center;padding:9px 12px;border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:999px}
+ .detail-shell .customer-landing-link{font-size:12px;line-height:1.4;padding:8px}
+ .detail-shell .detail-actions .solid-button{min-height:42px;padding:9px 14px;border-radius:999px;font-size:13px}
+ .detail-shell .space-options{gap:7px}
+ .detail-shell .space-options button{border-radius:12px;min-height:48px}
+ .detail-shell .material-section{padding-top:27px}
+ .detail-shell .material-section>.section-topline,.detail-shell .cross-series>.section-topline{display:none}
+ .detail-shell .material-heading,.detail-shell .cross-series-header{margin:0 0 14px;gap:12px}
+ .detail-shell .material-heading h2,.detail-shell .space-panel h2,.detail-shell .poster-cta h2,.detail-shell .cross-series-header h2{font-size:clamp(23px,2.4vw,31px);line-height:1.35;font-weight:600;margin:0;letter-spacing:0}
+ .detail-shell .material-heading p,.detail-shell .cross-series-header p{font-size:14px;line-height:1.55;margin:7px 0 0}
+ .detail-shell .material-cards{gap:12px}
+ .detail-shell .material-card-description{padding:13px;gap:8px}
+ .detail-shell .material-card-description h3{font-size:19px;line-height:1.35;margin:5px 0}
+ .detail-shell .material-card-description p{font-size:13px;line-height:1.5}
+ .detail-shell .poster-cta{margin-top:25px;padding:18px;border-radius:15px;gap:14px}
+ .detail-shell .poster-cta p{font-size:13px;line-height:1.5;margin:5px 0 0}
+ .detail-shell .poster-cta>div:last-child{margin-top:12px}
+ .detail-shell .cross-series{margin-top:24px;padding-top:0}
+ .detail-shell .cross-series-card{border-radius:12px;gap:10px}
+ .detail-shell .cross-series-card img{border-radius:7px}
+ .detail-shell .cross-series-card small{white-space:normal;overflow-wrap:anywhere;font-size:12px;line-height:1.4}
+}
+@media screen and (max-width:760px){
+ .atlas-shell .site-header{height:54px;padding-inline:18px}
+ .atlas-shell .theatre-hero{display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:13px 18px 19px}
+ .atlas-shell .theatre-copy{display:block}
+ .atlas-shell .theatre-copy h1{font-size:32px;line-height:1.25}
+ .atlas-shell .theatre-signature{margin-top:9px;width:27px}
+ .atlas-shell .theatre-copy p{font-size:13px;margin:8px 0 0}
+ .atlas-shell .theatre-explore{font-size:12px;margin-top:5px;padding:5px 0}
+ .atlas-shell .theatre-picture{aspect-ratio:16/11;width:100%}
+ .atlas-shell .theatre-rail{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+ .atlas-shell .theatre-style-nav{width:100%;gap:7px;padding:2px 0}
+ .atlas-shell .theatre-style-nav button{flex:0 0 auto;font-size:13px;padding:8px 12px;min-height:38px}
+ .atlas-shell .theatre-open{align-self:flex-start;font-size:12px;min-height:37px;padding:8px 13px}
+ .atlas-shell .theatre-note{font-size:11px;margin-top:-4px}
+ .atlas-shell .style-overview{padding-bottom:16px}
+ .atlas-shell .section-topline span:first-child,.atlas-shell .section-topline span:only-child,.atlas-shell .catalog-heading h2{font-size:23px}
+ .atlas-shell .style-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0;gap:8px}
+ .atlas-shell .style-grid .style-tile{height:auto;aspect-ratio:1/1;border-radius:12px}
+ .atlas-shell .style-tile-shade{border-radius:12px}
+ .atlas-shell .tile-meta{left:7px;right:4px;bottom:8px;gap:2px}
+ .atlas-shell .tile-meta strong{font-size:14px;white-space:normal;line-height:1.2}
+ .atlas-shell .tile-meta small{font-size:10px;line-height:1.3}
+ .atlas-shell .tile-arrow{display:none}
+ .atlas-shell .style-concept{margin-top:10px;padding:13px}
+ .atlas-shell .concept-copy{gap:4px 9px}
+ .atlas-shell .concept-copy h3{font-size:19px}
+ .atlas-shell .concept-copy p{font-size:12px;line-height:1.5}
+ .atlas-shell .concept-copy a{font-size:11px;padding:9px;gap:3px}
+ .atlas-shell .catalog-section{padding-block:16px 20px}
+ .atlas-shell .catalog-heading{margin:0 0 12px}
+ .atlas-shell .catalog-heading p{font-size:13px;margin-top:5px}
+ .atlas-shell .filter-bar{gap:7px;margin-bottom:8px}
+ .atlas-shell .filter-tabs button{white-space:nowrap;flex:0 0 auto;padding-inline:11px;font-size:13px;min-height:39px}
+ .atlas-shell .series-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .atlas-shell .series-tabs button{justify-content:space-between;font-size:12px}
+ .atlas-shell .suite-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+ .atlas-shell .suite-image{aspect-ratio:16/10}
+ .atlas-shell .suite-card-copy{padding:12px 13px 5px;gap:4px}
+ .atlas-shell .suite-card h3{font-size:21px;line-height:1.35}
+ .atlas-shell .suite-card-copy .suite-kind{font-size:12px}
+ .atlas-shell .consumer-card-footer{padding:7px 13px 12px}
+ .atlas-shell .consumer-card-footer .material-preview img{width:27px;height:27px}
+ .atlas-shell .consumer-card-footer .suite-share{min-height:37px}
+ .detail-shell .detail-hero{padding-top:16px;margin-bottom:16px}
+ .detail-shell .detail-title h1{font-size:27px}
+ .detail-shell .detail-actions{gap:7px;margin-top:12px}
+ .detail-shell .detail-actions .solid-button{margin:0}
+ .detail-shell .customer-share-detail{gap:7px;flex:1}
+ .detail-shell .customer-share-detail .text-button{font-size:12px;padding:8px 10px}
+ .detail-shell .customer-landing-link{padding:7px 0}
+ .detail-shell .detail-view{gap:10px}
+ .detail-shell .space-options{border:0;gap:8px}
+ .detail-shell .space-options button{border:1px solid var(--line);border-radius:12px;padding:10px 8px}
+ .detail-shell .space-options button.active:before{display:none}
+ .detail-shell .main-photo{border-radius:12px;overflow:hidden}
+ .detail-shell .material-section{padding-top:23px}
+ .detail-shell .material-heading h2,.detail-shell .space-panel h2,.detail-shell .poster-cta h2,.detail-shell .cross-series-header h2{font-size:22px}
+ .detail-shell .material-heading p,.detail-shell .cross-series-header p{font-size:13px}
+ .detail-shell .material-card-description h3{font-size:18px}
+ .detail-shell .poster-cta{margin-top:20px;padding:15px}
+}
+@media screen and (max-width:359px){
+ .atlas-shell .style-grid{gap:6px}
+ .atlas-shell .tile-meta{left:6px;bottom:6px}
+ .atlas-shell .tile-meta strong{font-size:12px}
+ .atlas-shell .tile-meta small{font-size:9px}
+ .atlas-shell .concept-copy{display:block}
+ .atlas-shell .concept-copy a{margin-top:8px}
+ .atlas-shell .theatre-copy h1{font-size:28px}
+ .atlas-shell .consumer-card-footer{gap:6px}
+}
+
+@media screen and (max-width:760px){
+ .atlas-shell .style-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .atlas-shell .style-grid .style-tile{aspect-ratio:1/1}
+ .atlas-shell .tile-meta{left:11px;right:10px;bottom:12px}
+ .atlas-shell .tile-meta strong{font-size:17px;line-height:1.3}
+ .atlas-shell .tile-meta small{font-size:11px}
+}
+
+@media screen{
+ .atlas-shell .search{background:#fff;border-color:#d1c9be;color:#302721}
+ .atlas-shell .search input{color:#302721}
+ .atlas-shell .search input::placeholder{color:#675c54;opacity:1}
+ .atlas-shell .filter-tabs button:not(.on),.atlas-shell .series-tabs button:not(.on),.atlas-shell .theatre-style-nav button:not(.active){background:#fff;color:#302721;border:1px solid #d1c9be}
+ .atlas-shell .filter-tabs button.on,.atlas-shell .series-tabs button.on,.atlas-shell .theatre-style-nav button.active{background:#2c211b;color:#fff;border:1px solid #2c211b}
+ .atlas-shell .series-tabs button:not(.on) span{color:#62574f;opacity:1}
+}
+
+@media screen{
+ .atlas-shell .header-actions .atlas-search-action{background:#fff;color:#302721;border-radius:999px;border:1px solid #d1c9be}
+ .detail-shell .photo-credit{background:rgba(255,255,255,.64);color:#292622;border-radius:999px;border:1px solid rgba(255,255,255,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:7px 11px}
+ .detail-shell .candidate-pill{line-height:1.55;font-size:12px}
+ .detail-shell .detail-view{margin-bottom:0}
+}
+@media screen and (max-width:760px){
+ .detail-shell .material-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+ .detail-shell .material-card{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:stretch}
+ .detail-shell .material-card .material-card-image{width:100%;height:100%;min-height:108px;aspect-ratio:auto;border-radius:0}
+ .detail-shell .material-card-image img{width:100%;height:100%;object-fit:cover}
+ .detail-shell .material-card-image span{top:8px;left:8px;border-radius:999px;background:rgba(255,255,255,.65);backdrop-filter:blur(7px);padding:5px 8px}
+ .detail-shell .material-card-description{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;min-height:108px}
+ .detail-shell .material-card-description>div{flex:1;min-width:0}
+ .detail-shell .material-card-description>strong{font-size:16px;flex:none;white-space:nowrap}
+ .detail-shell .material-card-description h3{font-size:17px;margin:4px 0;line-height:1.35}
+ .detail-shell .material-card-description p{font-size:12px;margin:0;line-height:1.45}
+}
+@media screen and (max-width:359px){.detail-shell .material-card{grid-template-columns:88px minmax(0,1fr)}.detail-shell .material-card-description{padding:9px;gap:6px}}
+
+/* Keep the source editorial headline, typography and title-before-photo order. */
+@media screen{
+ .atlas-shell .theatre-copy h1{font-size:clamp(56px,6.3vw,82px);line-height:1.18;font-weight:400;letter-spacing:-.025em}
+ .atlas-shell .theatre-copy h1>span>span{white-space:nowrap}
+ .atlas-shell .theatre-copy p{font-size:15px;line-height:1.7;margin-top:20px}
+ .atlas-shell .theatre-signature{margin-top:22px}
+}
+@media screen and (max-width:760px){
+ .atlas-shell .theatre-copy{order:-1}
+ .atlas-shell .theatre-copy h1{font-size:clamp(42px,10.9vw,68px);line-height:1.18;font-weight:400}
+ .atlas-shell .theatre-signature{margin-top:18px;width:28px}
+ .atlas-shell .theatre-copy p{font-size:12px;line-height:1.65;margin-top:13px}
+ .atlas-shell .theatre-copy{padding:6px 5px 10px}
+}
+
+/* Free horizontal browsing by touch, trackpad or mouse drag. */
+@media screen{
+ .atlas-shell .theatre-style-nav,.atlas-shell .filter-tabs{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scroll-snap-type:none;cursor:grab;user-select:none;-webkit-user-select:none}
+ .atlas-shell .theatre-style-nav.rail-dragging,.atlas-shell .filter-tabs.rail-dragging,.atlas-shell .rail-dragging button{cursor:grabbing;scroll-snap-type:none}
+}

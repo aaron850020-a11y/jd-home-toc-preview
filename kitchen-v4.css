@@ -387,3 +387,406 @@ body.kitchen-home-mode .brand-footer{display:none}
     align-self:flex-start;
   }
 }
+
+/* Updated Figma kitchen landing: the three service tags sit in the hero, not in a separate row. */
+.kitchen-story{top:69.62025%}
+.kitchen-hero .kitchen-hero-benefits{left:10.19%;width:79.63%;top:82.66%;gap:3.7cqw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.kitchen-hero-benefit{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:40px;gap:3px;padding:6px 4px;border:1px solid #fff9;border-radius:8px;background:linear-gradient(90deg,#ffe8d0,#dfb585);color:#292622;text-align:center}
+.kitchen-hero-benefit strong{font-size:clamp(12px,3.15cqw,22px);line-height:1.2;white-space:normal;font-weight:600}
+.kitchen-hero-benefit small{color:#70665e;font-size:clamp(10px,2.5cqw,16px);line-height:1.25;white-space:normal;overflow-wrap:anywhere}
+.kitchen-home-content{padding-top:clamp(24px,6.3cqw,45px);gap:clamp(20px,5.18519cqw,38px)}
+.kitchen-home .kitchen-section{gap:12px}
+.kitchen-section-title{text-align:center}
+.kitchen-section-title h2{font-size:clamp(24px,6.48148cqw,39px);line-height:1.25;letter-spacing:-.2px}
+.kitchen-section-title p{font-size:clamp(13px,3.05cqw,19px);line-height:1.55;margin:6px 0 0}
+.kitchen-guide-question{font-size:16px;font-weight:600;margin:9px 0 0;line-height:1.4;color:#3e322a}
+.kitchen-plan-list{gap:12px;align-items:stretch}
+.kitchen-plan-card{display:flex;flex-direction:column}
+.kitchen-plan-media{position:relative;overflow:hidden;border-radius:15px 15px 0 0}
+.kitchen-plan-media>.card-image{display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#f3eee9}
+.kitchen-plan-media>.card-image img{width:100%;height:100%;object-fit:cover}
+.kitchen-plan-position{position:absolute;top:12px;left:12px;max-width:calc(100% - 65px);padding:7px 10px;border-radius:6px;background:#f8efe5;color:#70472e;font-size:13px;line-height:1.35;font-weight:600;pointer-events:none}
+#main:not(.custom-page) .kitchen-plan-card .kitchen-heart-only{position:absolute;top:10px;right:10px;min-width:42px;width:42px;height:42px;min-height:42px;border:1px solid #fff8;background:#3e322abf;color:white;display:grid;place-items:center;border-radius:50%;padding:0}
+#main:not(.custom-page) .kitchen-plan-card .kitchen-heart-only.on{background:#e1251b;border-color:#e1251b}
+.kitchen-heart-only img{width:21px;height:21px;max-width:none;object-fit:contain}
+.kitchen-plan-card>.card-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:16px}
+.kitchen-plan-card .kitchen-plan-title{flex-wrap:wrap;gap:5px 8px}
+.kitchen-plan-card .kitchen-plan-title h3{font-size:17px;line-height:1.4;margin:0}
+.kitchen-plan-card .kitchen-area{font-size:11px;line-height:1.4;padding:5px 7px}
+.kitchen-plan-card .kitchen-plan-headline{font-size:20px;font-weight:600;color:#292622;line-height:1.4;margin:0;overflow-wrap:anywhere}
+.kitchen-plan-card .kitchen-plan-intro{font-size:14px;line-height:1.55;color:#70665e;margin:0}
+.kitchen-plan-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kitchen-plan-tags>span{font-size:12px;line-height:1.4;padding:5px 8px;border-radius:5px;color:#80502d;background:#f8efe5;white-space:normal}
+.kitchen-plan-bottom{margin-top:auto;padding-top:12px;gap:8px}
+.kitchen-plan-bottom .price{font-size:clamp(23px,5.92593cqw,42px)}
+.kitchen-plan-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;background:#3e322a;color:#fff!important;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600;white-space:nowrap}
+.kitchen-plan-link:hover{background:#514338}
+.kitchen-note{font-size:clamp(12px,2.6cqw,16px);line-height:1.55}
+.kitchen-compare-card{overflow:hidden;border:1px solid #e2e2e2;border-radius:15px;background:#fff}
+.kitchen-compare-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.4;text-align:center;color:#3e322a}
+.kitchen-compare-table th,.kitchen-compare-table td{padding:11px 5px;overflow-wrap:anywhere;white-space:normal;border-bottom:1px solid #e8e2db;vertical-align:middle}
+.kitchen-compare-table thead th{background:#f5ece1;font-weight:600;color:#3e322a}
+.kitchen-compare-table thead th:first-child{width:25%}
+.kitchen-compare-table tbody th{font-weight:500;color:#70665e;text-align:left;padding-left:12px}
+.kitchen-compare-table tbody tr:nth-child(even){background:#faf8f5}
+.kitchen-compare-table .kitchen-compare-price td{font-weight:600;color:#e1251b;white-space:nowrap;font-size:13px}
+.kitchen-common{padding:14px 16px 16px;background:#f8f5f1;color:#292622}
+.kitchen-common strong{font-size:15px;font-weight:600}
+.kitchen-common p{font-size:13px;line-height:1.55;color:#70665e;margin:5px 0 0}
+.kitchen-service-body{padding:14px;gap:14px}
+.kitchen-guarantees{gap:10px}
+.kitchen-guarantee{padding:13px 10px 13px 16px;gap:10px}
+.kitchen-guarantee>img{width:22px;height:22px;flex:0 0 22px}
+.kitchen-guarantee>div{gap:4px}
+.kitchen-guarantee strong{font-size:clamp(19px,4.8cqw,30px);line-height:1.25}
+.kitchen-guarantee small{font-size:clamp(12px,2.8cqw,17px);line-height:1.4}
+.kitchen-home-consult{padding:16px;gap:15px}
+.kitchen-home-consult h2{font-size:clamp(20px,4.8cqw,34px)}
+.kitchen-home-consult p{font-size:14px;line-height:1.6;margin-top:7px}
+.kitchen-home-consult .primary{font-size:15px;min-height:46px}
+.kitchen-home-footer{font-size:13px}
+/* Product detail: readable headings and consistent space between related cards. */
+.product-detail-page{--detail-gap:16px;--detail-pad:22px}
+.product-detail-page .detail-info{gap:14px}
+.product-detail-page .detail-info h1{font-size:clamp(27px,3vw,36px);font-weight:600;letter-spacing:0;line-height:1.28}
+.product-detail-page .detail-slogan{font-size:16px;line-height:1.55}
+.product-detail-page .detail-key-list{padding:12px 14px;gap:8px}
+.product-detail-page .detail-key-list li{align-items:flex-start;font-size:14px;gap:9px;line-height:1.5}
+.product-detail-page .detail-check-icon{display:block;flex:0 0 18px;width:18px;height:18px;margin-top:2px;color:#a16d40}
+.product-detail-page .detail-product-price small,.product-detail-page .detail-product-price em{font-size:12px}
+.product-detail-page .detail-area-badge{font-size:12px;padding:7px 9px;line-height:1.4}
+.product-detail-page .detail-helper,.product-detail-page .detail-price-notice{font-size:12px;line-height:1.65;margin:6px 0 0}
+.product-detail-page .detail-info .detail-price-notice{font-size:12px;margin:0;line-height:1.6}
+.product-detail-page .detail-backbar{font-size:13px;padding:9px 2px 0}
+#main:not(.custom-page) .product-detail-page>.detail-part{padding:var(--detail-pad)}
+#main:not(.custom-page) .product-detail-page>.detail-part h2{font-size:22px;line-height:1.35;margin:0 0 13px}
+.product-detail-page .detail-about{padding:0 18px}
+.product-detail-page .detail-disclosures{gap:0;margin-top:7px}
+.product-detail-page .detail-disclosure>summary{min-height:58px;padding:13px 0;gap:12px}
+.product-detail-page .detail-summary-copy{gap:5px}
+.product-detail-page .detail-summary-copy strong{font-size:17px;line-height:1.35}
+.product-detail-page .detail-summary-copy small{font-size:13px;line-height:1.45}
+.product-detail-page .detail-summary-thumb{width:82px;height:64px;flex:0 0 82px;border-radius:10px}
+.product-detail-page .detail-summary-thumb img{width:100%;height:100%;object-fit:cover}
+.product-detail-page .detail-summary-thumb img[src$=".svg"]{object-fit:contain;background:#f6f3ef;padding:2px}
+.product-detail-page .detail-summary-toggle{width:26px;height:26px;flex:0 0 26px}
+.product-detail-page .detail-summary-toggle:before{width:7px;height:7px}
+.product-detail-page .detail-disclosure-content{font-size:15px;line-height:1.6;padding:2px 0 14px}
+.product-detail-page .detail-disclosure-content p{font-size:14px;line-height:1.6;margin:7px 0}
+.product-detail-page .detail-fact-row{grid-template-columns:minmax(66px,.27fr) minmax(0,1fr);gap:11px;padding:12px 13px}
+.product-detail-page .detail-fact-row dt{font-size:13px;line-height:1.55}
+.product-detail-page .detail-fact-row dd{font-size:14px;line-height:1.6}
+.product-detail-page .detail-config-line{padding:11px 12px;font-size:14px;line-height:1.55;gap:10px}
+.product-detail-page .detail-config-line b{font-size:13px;max-width:105px}
+.product-detail-page .detail-readable{font-size:15px!important;line-height:1.65!important}
+#main:not(.custom-page) .product-detail-page .detail-disclosure-content>.detail-part>h2{font-size:18px;margin:7px 0 10px}
+.product-detail-page .detail-disclosure-content .eyebrow{font-size:12px;line-height:1.5}
+.product-detail-page .detail-disclosure-content .grid{gap:12px;margin:9px 0}
+.product-detail-page .detail-disclosure-content .card-body{padding:14px}
+.product-detail-page .detail-disclosure-content .card-body h3,.product-detail-page .detail-disclosure-content h3{font-size:16px;line-height:1.45;margin:6px 0}
+.product-detail-page .detail-disclosure-content .card-body p{font-size:14px;line-height:1.6;margin:5px 0}
+.product-detail-page .detail-disclosure-content .label{font-size:12px;line-height:1.4}
+.product-detail-page .detail-disclosure-content .notice{font-size:12px;line-height:1.6;margin-top:8px}
+.product-detail-page .detail-choice-card.choice-text-only .card-body{padding:13px 14px;gap:6px 8px}
+.product-detail-page .detail-choice-card.choice-text-only h3{font-size:16px;line-height:1.45;margin:0}
+.product-detail-page .detail-choice-card.choice-text-only p{font-size:14px;line-height:1.55;margin:0}
+.product-detail-page .detail-choice-card.choice-text-only .label{font-size:12px;padding:4px 7px}
+#main:not(.custom-page) .product-detail-page .detail-choice-card .choice-excluded{color:#c92b22!important;background:#fde7e4!important}
+.product-detail-page .detail-choice-card.choice-with-image{grid-template-columns:minmax(0,34%) minmax(0,1fr)}
+.product-detail-page .detail-choice-card.choice-with-image .card-image{aspect-ratio:1/1;object-fit:contain}
+.product-detail-page .life-config-copy h3{font-size:16px}
+.product-detail-page .life-config-copy p{font-size:14px;line-height:1.55}
+.product-detail-page .life-config-row{padding:10px;gap:12px}
+.product-detail-page .life-selection article h3{font-size:16px}
+.product-detail-page .life-selection article p{font-size:14px;line-height:1.5}
+.product-detail-page .detail-service-section{display:flex;flex-direction:column;gap:12px}
+#main:not(.custom-page) .product-detail-page .detail-service-section h2{margin-bottom:2px}
+.product-detail-page .detail-warranty-grid{gap:11px}
+.product-detail-page .detail-warranty-item{padding:14px 11px 14px 16px;gap:10px;min-height:77px}
+.product-detail-page .detail-warranty-item>img{width:22px;height:22px;flex:0 0 22px}
+.product-detail-page .detail-warranty-item strong{font-size:23px;line-height:1.25}
+.product-detail-page .detail-warranty-item small{font-size:13px;line-height:1.45}
+.product-detail-page .detail-service-note{font-size:12px;margin:0;line-height:1.6}
+.product-detail-page .detail-service-image{margin:4px 0 14px;border-radius:12px;width:100%;height:auto;object-fit:contain}
+.product-detail-page .detail-service-section .detail-disclosure-content p{margin:8px 0;font-size:14px;line-height:1.6}
+.product-detail-page .detail-faq-heading{font-size:16px;margin:15px 0 8px;color:#292622;line-height:1.4}
+.product-detail-page .detail-faq>summary{min-height:56px;padding:13px 0}
+.product-detail-page .detail-process{gap:11px}
+.product-detail-page .detail-process>div{padding:12px 13px;min-height:58px;gap:9px}
+.product-detail-page .detail-process>div>span{font-size:18px;line-height:1.3}
+.product-detail-page .detail-process>div>b{font-size:14px;line-height:1.45}
+.product-detail-page .detail-process-section .detail-helper{margin-top:12px}
+.product-detail-page .kitchen-suitable-body{display:flex;flex-direction:column;gap:8px;background:#f8f5f1;border-radius:12px;padding:13px 14px}
+.product-detail-page .kitchen-suitable-tag{align-self:flex-start;background:#f3e5d4;color:#80502d;border-radius:6px;padding:5px 8px;font-size:13px;font-weight:600;line-height:1.35}
+.product-detail-page .kitchen-suitable-body p{margin:0;font-size:15px;line-height:1.65;color:#3e322a}
+@media(min-width:761px){
+ .kitchen-story{top:65%}
+ .kitchen-hero .kitchen-hero-benefits{top:83%;left:50%;width:min(660px,80%);transform:translateX(-50%);gap:20px}
+ .kitchen-hero-benefit{min-height:54px;border-radius:12px}
+ .kitchen-home .kitchen-section{gap:18px}
+ .kitchen-plan-card .kitchen-plan-title h3{font-size:23px}
+ .kitchen-plan-card .kitchen-plan-headline{font-size:25px}
+ .kitchen-plan-card .kitchen-plan-intro{font-size:17px}
+ .kitchen-plan-tags>span{font-size:14px}
+ .kitchen-plan-link{font-size:16px}
+ .kitchen-compare-table{font-size:17px}
+ .kitchen-compare-table .kitchen-compare-price td{font-size:17px}
+ .kitchen-common p{font-size:16px}
+ .kitchen-guide-question{font-size:20px}
+}
+@media(max-width:760px){
+ body{font-size:15px}
+ .mobile-bar span{font-size:12px;line-height:1.2}
+ .header .list-btn{font-size:13px}
+ .kitchen-home-content{padding-top:24px;gap:22px}
+ .kitchen-plan-card>.card-body{padding:14px;gap:9px}
+ .kitchen-plan-card .kitchen-plan-title h3{font-size:17px}
+ .kitchen-plan-card .kitchen-area{font-size:12px}
+ .kitchen-note{font-size:12px}
+ .product-detail-page{--detail-gap:12px;--detail-pad:16px}
+ .product-detail-page .detail-info{padding:16px;gap:12px}
+ .product-detail-page .detail-info h1{font-size:27px;line-height:1.3}
+ .product-detail-page .detail-slogan{font-size:15px;line-height:1.55}
+ .product-detail-page .detail-product-price>span{font-size:31px}
+ .product-detail-page .detail-key-list{padding:11px 12px;gap:8px}
+ .product-detail-page .detail-key-list li{font-size:14px}
+ #main:not(.custom-page) .product-detail-page .detail-actions-row .primary{min-height:46px;font-size:15px;padding:10px 8px}
+ #main:not(.custom-page) .product-detail-page .detail-actions-row .save{min-height:46px;font-size:14px;padding:10px 12px}
+ #main:not(.custom-page) .product-detail-page>.detail-part{padding:16px;margin:0}
+ #main:not(.custom-page) .product-detail-page>.detail-part h2{font-size:21px;line-height:1.35;margin-bottom:12px}
+ .product-detail-page .detail-about{padding:0 16px}
+ .product-detail-page .detail-disclosure>summary{min-height:56px;padding:11px 0;gap:10px}
+ .product-detail-page .detail-summary-copy strong{font-size:17px;line-height:1.4}
+ .product-detail-page .detail-summary-copy small{font-size:13px;line-height:1.45}
+ .product-detail-page .detail-summary-thumb{width:76px;height:60px;flex:0 0 76px}
+ .product-detail-page .detail-summary-toggle{width:24px;height:24px;flex:0 0 24px}
+ .product-detail-page .detail-disclosure-content{padding-bottom:12px}
+ .product-detail-page .detail-config-line{font-size:14px;line-height:1.55;padding:11px 10px;gap:7px}
+ .product-detail-page .detail-config-line b{font-size:13px;max-width:86px}
+ .product-detail-page .detail-fact-row{font-size:14px;padding:10px 11px}
+ .product-detail-page .detail-fact-row dd{font-size:14px}
+ .product-detail-page .detail-disclosure-content .card-body{padding:12px}
+ .product-detail-page .detail-disclosure-content .card-body h3{font-size:16px}
+ .product-detail-page .detail-choice-card.choice-text-only h3{font-size:16px}
+ .product-detail-page .detail-choice-card.choice-text-only .card-body{padding:12px}
+ .product-detail-page .detail-choice-card.choice-text-only p{font-size:14px}
+ .product-detail-page .detail-service-section{gap:12px}
+ #main:not(.custom-page) .product-detail-page .detail-service-section h2{margin-bottom:2px}
+ .product-detail-page .detail-warranty-item{padding:14px 9px 14px 15px;gap:8px;min-height:76px}
+ .product-detail-page .detail-warranty-item strong{font-size:21px}
+ .product-detail-page .detail-warranty-item small{font-size:12px}
+ .product-detail-page .detail-warranty-grid{gap:9px}
+ .product-detail-page .detail-process{gap:9px}
+ .product-detail-page .detail-process>div{padding:12px 11px;gap:8px}
+ .product-detail-page .detail-process>div>b{font-size:14px}
+ .product-detail-page .detail-process>div>span{font-size:17px}
+ .product-detail-page .detail-faq>summary{min-height:54px}
+ #main:not(.custom-page) .page-title h1{font-size:28px}
+ #main:not(.custom-page) .section-title h2{font-size:23px}
+ #main:not(.custom-page) .page-title p,#main:not(.custom-page) .section-title p{font-size:14px;line-height:1.55}
+ #main:not(.custom-page) .card-body :is(p,.home-card-intro){font-size:13px;line-height:1.5}
+ #main:not(.custom-page) :is(.spaces-page,.furniture-page,.shop-furniture-grid) .card-body h3{font-size:16px;line-height:1.4}
+ #main:not(.custom-page) .card-body .label{font-size:12px;line-height:1.4}
+ #main:not(.custom-page) .catalog-price-row .price{font-size:19px}
+ #main:not(.custom-page) .notice{font-size:12px;line-height:1.6}
+ #main:not(.custom-page) .pills .pill{font-size:13px;min-height:38px}
+ #main:not(.custom-page) .plain h3{font-size:18px;line-height:1.4}
+ #main:not(.custom-page) .plain p{font-size:14px;line-height:1.55}
+ #panel .panel-head b{font-size:19px}
+ #panel p,#panel .saved-row p{font-size:14px;line-height:1.5}
+ .consult-dialog #consultDescription{font-size:14px;line-height:1.55}
+ .footer-note{font-size:12px;line-height:1.55}
+ .brand-footer .footer-categories{font-size:12px}
+}
+@media(max-width:359px){
+ .kitchen-hero .kitchen-hero-benefits{top:81.8%;left:7%;width:86%;gap:6px}
+ .kitchen-hero-benefit{min-height:40px;padding:5px 3px}
+ .kitchen-hero-benefit small{font-size:10px}
+ .kitchen-plan-card>.card-body{padding:12px}
+ .kitchen-plan-card .kitchen-plan-headline{font-size:18px}
+ .kitchen-plan-card .kitchen-plan-title h3{font-size:16px}
+ .kitchen-plan-card .kitchen-area{font-size:11px}
+ .kitchen-plan-link{font-size:13px;padding:9px 12px}
+ .kitchen-plan-bottom .price{font-size:23px}
+ .kitchen-compare-table{font-size:12px}
+ .kitchen-compare-table .kitchen-compare-price td{font-size:12px}
+ .kitchen-compare-table td,.kitchen-compare-table th{padding:9px 3px}
+ .kitchen-compare-table tbody th{padding-left:7px}
+ .kitchen-service-body{padding:10px}
+ .kitchen-guarantee{padding:11px 7px 11px 12px;gap:7px}
+ .kitchen-guarantee>img{width:19px;height:19px;flex-basis:19px}
+ .kitchen-guarantee small{font-size:11px}
+ .product-detail-page{--detail-pad:13px}
+ #main:not(.custom-page) .product-detail-page>.detail-part{padding:13px}
+ .product-detail-page .detail-info{padding:13px}
+ .product-detail-page .detail-info h1{font-size:24px}
+ .product-detail-page .detail-product-price>span{font-size:27px}
+ .product-detail-page .detail-summary-thumb{width:65px;height:52px;flex-basis:65px}
+ .product-detail-page .detail-summary-copy strong{font-size:16px}
+ .product-detail-page .detail-summary-copy small{font-size:12px}
+ #main:not(.custom-page) .product-detail-page .detail-actions-row .primary{font-size:13px;padding:9px 7px}
+ #main:not(.custom-page) .product-detail-page .detail-actions-row .save{font-size:13px;padding:9px}
+ .product-detail-page .detail-warranty-item{padding:12px 8px 12px 12px;gap:7px}
+ .product-detail-page .detail-warranty-item>img{width:19px;height:19px;flex-basis:19px}
+ .product-detail-page .detail-warranty-item small{font-size:11px}
+ .product-detail-page .detail-process>div>b{font-size:13px}
+}
+
+/* Consistent space cards, generous tables and fixed floating dock width. */
+.kitchen-hero-benefit small{transform:translateY(-4px)}
+.kitchen-guarantee>img,.product-detail-page .detail-warranty-item>img{width:30px;height:30px;flex:0 0 30px}
+.kitchen-guarantee,.product-detail-page .detail-warranty-item{gap:11px}
+.kitchen-compare-table th,.kitchen-compare-table td{padding:16px 7px;line-height:1.5}
+.kitchen-compare-table thead th:first-child{width:22%}
+.kitchen-compare-table tbody tr:nth-child(n){background:transparent}
+.kitchen-compare-table tr :is(th,td):nth-child(1){background:#fff}
+.kitchen-compare-table tr :is(th,td):nth-child(2){background:#f5f5f5}
+.kitchen-compare-table tr :is(th,td):nth-child(3){background:#fef9ef}
+.kitchen-compare-table tr :is(th,td):nth-child(4){background:#f1f6f7}
+.kitchen-compare-table thead tr th:nth-child(1){background:#fff}
+.kitchen-compare-table thead tr th:nth-child(2){background:#eaeaea}
+.kitchen-compare-table thead tr th:nth-child(3){background:#f8ecd9}
+.kitchen-compare-table thead tr th:nth-child(4){background:#e2edf0}
+.kitchen-compare-table tr > * + *{border-left:1px solid #e5e5e5}
+.kitchen-compare-table tbody th{padding-left:11px}
+.kitchen-common{padding:18px 16px;background:#fafafa}
+.product-detail-page .detail-facts-table,.product-detail-page .detail-config-table{border:1px solid #e9e3dd;border-radius:12px;overflow:hidden;background:#fff}
+.product-detail-page .detail-fact-row,.product-detail-page .detail-config-line{padding:0;gap:0;align-items:stretch;min-height:50px}
+.product-detail-page .detail-fact-row{grid-template-columns:minmax(76px,.32fr) minmax(0,1fr)}
+.product-detail-page .detail-fact-row dt,.product-detail-page .detail-fact-row dd,.product-detail-page .detail-config-line span,.product-detail-page .detail-config-line b{display:flex;align-items:center;padding:14px 12px;min-width:0;overflow-wrap:anywhere;line-height:1.6}
+.product-detail-page .detail-fact-row dt{background:#f3efe9;font-weight:500}
+.product-detail-page .detail-fact-row dd{background:#fff}
+.product-detail-page .detail-config-line{grid-template-columns:minmax(0,1fr) minmax(74px,29%);border-bottom-color:#e9e3dd}
+.product-detail-page .detail-config-line span{background:#fff}
+.product-detail-page .detail-config-line b{background:#f3efe9;max-width:none;justify-content:center;text-align:center;font-weight:600}
+.product-detail-page .life-config-list{gap:12px}
+.product-detail-page .life-config-row{padding:14px;gap:14px}
+.product-detail-page .life-config-copy p{margin:5px 0}
+#main:not(.custom-page) .spaces-page>.space-plan-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#main:not(.custom-page) .spaces-page .kitchen-plan-card .card-body{padding:16px}
+#main:not(.custom-page) .spaces-page .kitchen-plan-card .card-body h3{font-size:19px;line-height:1.4}
+.space-plan-list .kitchen-plan-bottom .price{font-size:26px;white-space:nowrap}
+.space-plan-list .kitchen-plan-media{flex:none}
+@media(max-width:760px){
+ body .mobile-bar,body.kitchen-home-mode .mobile-bar{left:max(4.9vw,env(safe-area-inset-left,0px));right:max(4.9vw,env(safe-area-inset-right,0px));box-sizing:border-box}
+ #main:not(.custom-page) .spaces-page>.space-plan-list{grid-template-columns:minmax(0,1fr);gap:14px}
+ #main:not(.custom-page) .spaces-page .kitchen-plan-card .card-body{padding:14px}
+ #main:not(.custom-page) .spaces-page .kitchen-plan-card .card-body h3{font-size:17px}
+ .space-plan-list .kitchen-plan-bottom .price{font-size:24px}
+ .kitchen-guarantee>img,.product-detail-page .detail-warranty-item>img{width:27px;height:27px;flex-basis:27px}
+ .kitchen-guarantee,.product-detail-page .detail-warranty-item{gap:8px}
+}
+@media(max-width:359px){
+ .kitchen-compare-table th,.kitchen-compare-table td{padding:14px 3px}
+ .kitchen-compare-table tbody th{padding-left:7px}
+ .kitchen-guarantee>img,.product-detail-page .detail-warranty-item>img{width:24px;height:24px;flex-basis:24px}
+ .kitchen-guarantee,.product-detail-page .detail-warranty-item{gap:7px}
+ .product-detail-page .detail-fact-row dt,.product-detail-page .detail-fact-row dd,.product-detail-page .detail-config-line span,.product-detail-page .detail-config-line b{padding:12px 9px}
+}
+
+/* Spring-like selected state only; the floating dock never changes size or position. */
+@keyframes jdNavSpring{0%{transform:scale(.95,.94)}38%{transform:translateY(-1px) scale(1.045,1.035)}70%{transform:scale(.985,.99)}100%{transform:scale(1)}}
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){
+ .mobile-bar a.active{animation:jdNavSpring 370ms cubic-bezier(.22,.7,.26,1) both;transform-origin:center center}
+}
+@media(prefers-reduced-motion:reduce){.mobile-bar a.active{animation:none}}
+
+#main:not(.custom-page) .spaces-page .kitchen-plan-media>.card-image{aspect-ratio:16/9;height:auto}
+.kitchen-guarantee small,.product-detail-page .detail-warranty-item small,.kitchen-common p{text-wrap:balance}
+@media(min-width:360px) and (max-width:760px){
+ .kitchen-guarantee,.product-detail-page .detail-warranty-item{padding-right:6px;gap:7px}
+}
+
+/* Consumer shopping: only the product identity and useful quick facts in a card. */
+#main:not(.custom-page) .compact-save{display:grid;place-items:center;min-width:42px;width:42px;height:42px;min-height:42px;padding:0;border-radius:50%;border:1px solid #d7d0c9;background:#3e322a;color:#fff;flex:0 0 42px}
+#main:not(.custom-page) .compact-save.on{background:#e1251b;border-color:#e1251b;color:#fff}
+.compact-save img{width:21px;height:21px;object-fit:contain;display:block}
+#main:not(.custom-page) .product-detail-page .detail-actions-row .compact-save{width:46px;min-width:46px;height:46px;min-height:46px;padding:0;flex:0 0 46px}
+.shopping-page .page-title{padding:26px 0 15px}
+.shopping-page .page-title h1{margin:0;letter-spacing:0}
+.shopping-page .page-title p{margin:6px 0 0}
+.shopping-page>.pills{margin:0 0 16px}
+.shopping-page .shop-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shopping-page .shop-category-tile{display:flex;flex-direction:column;box-shadow:none}
+.shopping-page .shop-category-tile .card-image{aspect-ratio:4/3}
+.shop-category-name{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 14px}
+.shop-category-name h3{font-size:18px;line-height:1.35;margin:0;color:#292622}
+.shop-category-name span{font-size:18px;color:#80502d}
+#main:not(.custom-page) .shopping-page .section{padding:25px 0 18px;border:0}
+.shopping-page .section-title{margin:0 0 14px}
+.shopping-page .section-title h2{margin:0;font-size:26px;letter-spacing:0}
+.shopping-page .shop-furniture-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:stretch}
+.shopping-page .shop-product-card{display:flex;flex-direction:column;min-width:0;border-radius:15px;overflow:hidden;box-shadow:none}
+.shop-product-media{position:relative;overflow:hidden;background:#fff}
+.shopping-page .shop-product-media .card-image{aspect-ratio:1/1;background:#fff;height:auto;width:100%;display:block}
+.shopping-page .shop-product-media .card-image img{object-fit:contain;width:100%;height:100%;background:#fff;display:block}
+#main:not(.custom-page) .shop-product-media .shop-image-heart{position:absolute;right:9px;top:9px;background:#3e322abf;border:1px solid #fff9;color:white;z-index:2}
+#main:not(.custom-page) .shop-product-media .shop-image-heart.on{background:#e1251b;border-color:#e1251b}
+#main:not(.custom-page) .shopping-page .shop-product-card .card-body{padding:13px;display:flex;flex-direction:column;gap:5px;flex:1;min-height:0}
+.shop-brand{display:block;color:#80502d;font-size:12px;line-height:1.45;font-weight:500}
+#main:not(.custom-page) .shopping-page .shop-product-card h3{font-size:17px;line-height:1.3;margin:0;min-height:0}
+.shop-product-title{display:flex;flex-direction:column;gap:3px;color:#292622}
+.shop-model{font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+#main:not(.custom-page) .shopping-page .shop-product-card .shop-size{font-size:12px;min-height:0;display:block;line-height:1.45;color:#776f67;margin:0;overflow-wrap:anywhere}
+.shop-card-link{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;line-height:1.4;color:#80502d;align-self:flex-start;padding:7px 0;margin-top:auto}
+.shop-category-filter .pills{margin:0 0 14px;gap:7px}
+.shopping-page .shop-feature{border-radius:15px;overflow:hidden;margin:0;background:#fff;box-shadow:none}
+.shopping-page .shop-feature>img{aspect-ratio:16/9}
+.shopping-page .shop-feature .feature-copy{padding:18px}
+.shopping-page .shop-feature h2{font-size:25px;line-height:1.35;letter-spacing:0;margin:0}
+.shopping-page .shop-feature p{margin:7px 0 0;font-size:14px;line-height:1.5}
+.shopping-page .shop-text-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.shop-text-card{display:flex;flex-direction:column;padding:16px;gap:9px;border-radius:15px;box-shadow:none;min-width:0}
+.shop-text-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;min-width:0}
+.shop-text-head>div{min-width:0;flex:1}
+.shop-text-head h3{font-size:19px;line-height:1.4;margin:4px 0 0;overflow-wrap:anywhere}
+.shop-text-head .shop-qualifier{font-size:13px;color:#80502d;line-height:1.5;margin:4px 0 0}
+.shop-text-card .shop-spec{margin:0;font-size:14px;line-height:1.55;color:#70665e;white-space:normal;overflow-wrap:anywhere}
+.shop-text-card .shop-card-link{padding:3px 0 0;min-height:23px}
+.shopping-page .filter-row{margin:0 0 12px;gap:8px}
+.shopping-page .notice{margin:16px 0 0}
+@media(max-width:760px){
+ #main:not(.custom-page) .shopping-page .page-title{padding:19px 0 10px}
+ #main:not(.custom-page) .shopping-page .page-title h1{font-size:25px}
+ .shopping-page>.pills{gap:7px;margin-bottom:13px}
+ .shopping-page .shop-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+ .shop-category-name{padding:9px 8px;gap:3px}
+ .shop-category-name h3{font-size:13px;white-space:nowrap}
+ .shop-category-name span{font-size:12px}
+ #main:not(.custom-page) .shopping-page .section{padding:20px 0 12px}
+ .shopping-page .section-title{margin:0 0 12px}
+ #main:not(.custom-page) .shopping-page .section-title h2{font-size:21px}
+ .shopping-page .shop-furniture-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #main:not(.custom-page) .shopping-page .shop-product-card .card-body{padding:10px 11px;gap:4px}
+ #main:not(.custom-page) .shopping-page .shop-product-card h3{font-size:16px}
+ .shop-model{font-size:12.5px}
+ .shop-card-link{font-size:12px;padding:7px 0 3px}
+ .shopping-page .shop-feature .feature-copy{padding:13px 15px}
+ .shopping-page .shop-feature h2{font-size:21px}
+ .shopping-page .shop-feature p{font-size:13px;margin:3px 0 0}
+ .shopping-page .shop-text-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .shop-text-card{padding:13px 14px;gap:8px}
+ .shop-text-head h3{font-size:17px}
+ .shop-text-card .shop-spec{font-size:13px}
+ #main:not(.custom-page) .shop-product-media .compact-save{right:7px;top:7px;min-width:40px;width:40px;height:40px;min-height:40px;flex-basis:40px}
+ .shop-product-media .compact-save img{width:20px;height:20px}
+}
+@media(max-width:359px){.shop-category-name h3{font-size:12px}.shop-category-name{padding:9px 6px}.shop-category-name span{display:none}.shopping-page .shop-furniture-grid{gap:8px}#main:not(.custom-page) .shopping-page .shop-product-card .card-body{padding:9px}}
+
+.kitchen-section-title .kitchen-guide-question,.kitchen-section-title .kitchen-guide-question+p{color:#3e322a}
+
+/* Flush shopping feature images and pure-white furniture detail image frames. */
+#main:not(.custom-page) .shopping-page .shop-feature{min-height:0;align-items:stretch;grid-template-rows:auto auto;padding:0;gap:0}
+#main:not(.custom-page) .shopping-page .shop-feature>img{display:block;align-self:start;aspect-ratio:16/9;width:100%;height:auto;min-height:0;max-height:none;margin:0;border-radius:0;object-fit:cover}
+#main:not(.custom-page) .product-detail-page .detail-media{align-items:flex-start;justify-content:flex-start}
+#main:not(.custom-page) .product-detail-page.furniture-detail .detail-media,#main:not(.custom-page) .product-detail-page.furniture-detail .detail-top .big,#main:not(.custom-page) .product-detail-page.furniture-detail .detail-media>.big{background:#fff}
+#main:not(.custom-page) .product-detail-page.furniture-detail .detail-top .big{object-fit:contain}
+.product-detail-page .detail-backbar{padding:0 2px 0;gap:7px}
+.product-detail-page .detail-backbar .detail-back-action{display:inline-flex;align-items:center;gap:4px;font-size:16px;line-height:1.35;min-height:44px;padding:0 7px 0 0;color:#3e322a;font-weight:500;min-width:0}
+.product-detail-page .detail-back-icon{width:24px;height:24px;flex:0 0 24px}
+.product-detail-page .detail-backbar>span{font-size:12px;flex:none}
+@media(max-width:359px){.product-detail-page .detail-backbar .detail-back-action{gap:0}.product-detail-page .detail-backbar>span{font-size:11px}}
+
+/* Keep plan actions aligned, with four extra pixels before the lighter divider. */
+.kitchen-plan-bottom{position:relative;border-top:0;padding-top:17px}
+.kitchen-plan-bottom::before{content:"";position:absolute;top:4px;left:0;right:0;height:1px;background:#eee9e4;pointer-events:none}
