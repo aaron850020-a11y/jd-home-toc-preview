@@ -237,3 +237,33 @@ body.atlas-mode{overflow:hidden}body.atlas-mode .brand-footer{display:none}#main
 /* Keep exact layout bounds while bleeding the masked playback surface 1px across anti-aliased artwork edges. */
 .kitchen-welcome .welcome-video:not(.expanded){overflow:visible;background:transparent;border-radius:0;-webkit-mask-image:none;mask-image:none}
 .kitchen-welcome .welcome-video:not(.expanded) .welcome-video-surface{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);-webkit-mask-image:url('img/jd-kitchen-v2-mask.png');mask-image:url('img/jd-kitchen-v2-mask.png');-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;mask-mode:alpha;border-radius:2.222222222cqw}
+/* Home consultation: quiet, brand-led entry point and native QR image interaction. */
+.home-consult{position:fixed;right:28px;bottom:28px;z-index:25;width:64px;height:64px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:#E1251B;color:#fff;box-shadow:0 5px 20px #75201630;font-weight:600;padding:0;transition:background .18s,transform .2s}
+.home-consult svg{width:26px;height:26px}
+.home-consult span{font-size:12px;line-height:1}
+.home-consult:hover{background:#c81a16;transform:translateY(-2px)}
+.home-consult:active{transform:scale(.96)}
+.home-consult:focus-visible{outline:2px solid #333;outline-offset:3px}
+body.consult-modal-open{overflow:hidden}
+.consult-dialog{position:fixed;inset:0;margin:auto;width:min(366px,calc(100vw - 36px));height:max-content;max-height:calc(100dvh - 28px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow:auto;padding:32px 26px 24px;text-align:center;border:0;border-radius:22px;background:#fff;color:#2b2725;box-shadow:0 22px 70px #18100b38;animation:consult-pop .22s cubic-bezier(.2,.65,.3,1)}
+.consult-dialog::backdrop{background:#1b1715a3;backdrop-filter:blur(3px)}
+.consult-close{position:absolute;top:13px;right:13px;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#f4f2ef;color:#6a635c;padding:0}
+.consult-close:hover{background:#ece8e3}
+.consult-brand{display:flex;align-items:center;justify-content:center;gap:7px;margin:4px 0 24px}
+.consult-brand img{width:133px;height:auto;aspect-ratio:640/127;object-fit:contain}
+.consult-brand span{color:#E1251B;border:1px solid currentColor;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;height:26px;border-radius:3px;font-size:11px;line-height:1;font-weight:600}
+.consult-dialog h2{font-size:25px;font-weight:600;letter-spacing:.3px;line-height:1.3;margin:0 0 8px;color:#2c2520}
+.consult-dialog #consultDescription{font-size:13px;color:#82756b;line-height:1.6;margin:0 0 21px}
+.consult-qr-card{display:flex;flex-direction:column;align-items:center;width:100%;background:#faf8f5;border:1px solid #ece7e0;border-radius:14px;padding:13px 12px 14px}
+.consult-qr{display:block;width:min(216px,100%);height:auto;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:4px;pointer-events:auto;user-select:auto;-webkit-user-select:auto;-webkit-touch-callout:default;touch-action:auto;image-rendering:pixelated}
+.consult-qr-note{display:block;font-weight:600;font-size:13px;color:#655950;margin-top:11px;letter-spacing:.15px}
+.consult-demo-note{font-size:11px;color:#8b8177;line-height:1.5;margin:10px 0 16px}
+.consult-save{min-height:46px;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border-radius:9px;background:#E1251B;color:white;font-size:15px;font-weight:600;transition:background .18s}
+.consult-save:hover{background:#c81a16}
+.consult-footer{margin-top:17px;font-size:11px;color:#a49587;letter-spacing:.1px;line-height:1.4}
+@keyframes consult-pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:760px){.home-consult{right:max(18px,calc(env(safe-area-inset-right,0px) + 10px));bottom:calc(var(--jd-nav-height,82px) + 13px);width:57px;height:57px;gap:3px}.home-consult svg{width:24px;height:24px}.home-consult span{font-size:11px}.consult-dialog{padding:30px 23px 21px}}
+@media(max-width:350px),(max-height:650px){.consult-dialog{padding:23px 20px 18px}.consult-brand{margin:2px 0 17px}.consult-dialog h2{font-size:22px}.consult-dialog #consultDescription{margin-bottom:14px}.consult-qr{width:min(190px,100%)}.consult-qr-card{padding:9px 10px 10px}.consult-footer{margin-top:11px}}
+@media(prefers-reduced-motion:reduce){.consult-dialog,.home-consult{animation:none;transition:none}}
+
+.consult-qr-card{margin-bottom:18px}

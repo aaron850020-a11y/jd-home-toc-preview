@@ -157,3 +157,22 @@
 
 /* Embedded consumer navigation floats above the catalog; reserve scrolling room. */
 @media screen and (max-width:760px){body{padding-bottom:var(--jd-atlas-clearance,0px)}}
+/* JD kitchen refresh: preserve atlas artwork, navigation, data and individual style palettes. */
+@media screen {
+ body.atlas-shell,body.detail-shell{--paper:#f7f5f2;--surface:#fff;--line:#e2e2e2;--ink:#292622;--quiet:#70665e;--accent:#80502d}
+ .atlas-shell .style-concept,.atlas-shell .suite-card,.detail-shell .material-card{border-radius:15px;overflow:hidden;background:#fff;border:1px solid #e2e2e2}
+ .atlas-shell .suite-card-copy{padding:15px}
+ .atlas-shell :is(.suite-image,.style-image,.style-card,.style-entry,.palette-sample,.series-tabs button,.search),.detail-shell :is(.material-card,.detail-actions,.material-card-image,.scene-image,.scene-photo,.scene-card,.scene-render,.detail-gallery img){border-radius:15px}
+ .atlas-shell .style-concept{border-left:1px solid #e2e2e2}
+ .atlas-shell .suite-card .suite-image{border-radius:15px 15px 0 0}
+ .detail-shell .material-card .material-card-image{border-radius:15px 15px 0 0}
+ .detail-shell .atlas-detail-back{border-radius:15px}
+}
+@media screen{
+ .atlas-shell .style-grid .style-tile,.atlas-shell .style-tile-shade,.atlas-shell .theatre-scene,.detail-shell .detail-view,.detail-shell .space-material-key,.detail-shell .poster-cta,.atlas-shell .customer-share-card,.detail-shell .customer-share-detail{border-radius:15px;overflow:hidden}
+ .atlas-shell .suite-card,.detail-shell .material-card,.atlas-shell .style-concept{background:#fff;border-color:#e2e2e2;color:#292622}
+ .atlas-shell .suite-card-copy>p,.detail-shell .material-card-description :is(p,small),.atlas-shell .concept-copy p{color:#70665e}
+ .atlas-shell .filter-tabs button,.atlas-shell .series-tabs button,.atlas-shell .search,.detail-shell .detail-actions button,.detail-shell .detail-actions a{border-radius:15px}
+}
+/* Small-screen catalog information wraps instead of being ellipsized. */
+@media(max-width:760px){.atlas-shell .suite-card-copy>p{white-space:normal;text-overflow:clip;overflow:visible;overflow-wrap:anywhere;line-height:1.45}.atlas-shell .suite-card h3,.detail-shell .detail-title h1,.detail-shell .material-card-description h3,.detail-shell .material-card-description p{overflow-wrap:anywhere;white-space:normal}.atlas-shell .suite-card-copy{padding:11px}.atlas-shell .catalog-section{padding-block:24px}.atlas-shell .suite-grid{gap:14px}.detail-shell .material-card-description{gap:8px;flex-wrap:wrap;padding:12px}.detail-shell .material-card-description>div{min-width:0}.detail-shell .material-card-description>strong{white-space:normal;overflow-wrap:anywhere}}
